@@ -17,6 +17,7 @@ export const business = {
   bookingUrl: "https://www.bokadirekt.se/places/silver-nagelstudio-44901",
   bookingLabel: "Boka på Bokadirekt",
   websiteUrl: null as string | null,
+  logoImage: "/images/logo.jpg" as string | null,
   heroImage: "/images/hero.jpg",
   aboutImage: "/images/gallery-2.jpg",
   facebookUrl: null as string | null,
@@ -95,7 +96,7 @@ export const business = {
       icon: "🦶",
       description: "Fotbehandling hos Silver Nagelstudio — noggrant utfört med premiumprodukter och personlig service.",
       duration: "30–90 min",
-      priceFrom: null,
+      priceFrom: 650,
       note: "Kontakta oss för aktuella priser.",
     },
     {
@@ -104,7 +105,7 @@ export const business = {
       icon: "✨",
       description: "Manikyr med gellack hos Silver Nagelstudio — noggrant utfört med premiumprodukter och personlig service.",
       duration: "30–90 min",
-      priceFrom: null,
+      priceFrom: 420,
       note: "Kontakta oss för aktuella priser.",
     },
     {
